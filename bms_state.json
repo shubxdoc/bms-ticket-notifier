@@ -116,7 +116,7 @@
       "date": "20261217",
       "cat": "GOLD + 3D GlassL",
       "price": "400.00",
-      "status": "1",
+      "status": "0",
       "movie": "Avengers: Doomsday",
       "screen": "PCX Screen \u00b7 English \u2022 MS-Infinity Vsn 3d"
     },
@@ -126,7 +126,7 @@
       "date": "20261217",
       "cat": "GOLD + 3D GlassL",
       "price": "400.00",
-      "status": "1",
+      "status": "0",
       "movie": "Avengers: Doomsday",
       "screen": "PCX Screen \u00b7 English \u2022 MS-Infinity Vsn 3d"
     },
@@ -136,7 +136,7 @@
       "date": "20261217",
       "cat": "GOLD + 3D GlassL",
       "price": "400.00",
-      "status": "1",
+      "status": "0",
       "movie": "Avengers: Doomsday",
       "screen": "PCX Screen \u00b7 English \u2022 MS-Infinity Vsn 3d"
     },
@@ -207,6 +207,36 @@
       "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "2",
+      "movie": "Dune: Part Three",
+      "screen": "PCX HDR by BARCO \u00b7 English \u2022 HDR By Barco"
+    },
+    "PRHN|259273|20261217|GOLD + 3D GlassL": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:00 AM",
+      "date": "20261217",
+      "cat": "GOLD + 3D GlassL",
+      "price": "400.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "PCX Screen \u00b7 English \u2022 MS-Infinity Vsn 3d"
+    },
+    "PRHN|259228|20261216|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "06:00 PM",
+      "date": "20261216",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "1",
+      "movie": "Dune: Part Three",
+      "screen": "PCX HDR by BARCO \u00b7 English \u2022 HDR By Barco"
+    },
+    "PRHN|259229|20261216|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:55 PM",
+      "date": "20261216",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "1",
       "movie": "Dune: Part Three",
       "screen": "PCX HDR by BARCO \u00b7 English \u2022 HDR By Barco"
     }
