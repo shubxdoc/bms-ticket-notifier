@@ -176,7 +176,7 @@
       "date": "20261218",
       "cat": "EXECUTIVE",
       "price": "295.00",
-      "status": "2",
+      "status": "1",
       "movie": "Dune: Part Three",
       "screen": "PCX HDR by BARCO \u00b7 English \u2022 HDR By Barco"
     },
@@ -279,7 +279,7 @@
       "movie": "Dune: Part Three"
     },
     "ET00491771|20261219": {
-      "status": "BOOKABLE",
+      "status": "AVAILABLE",
       "movie": "Dune: Part Three"
     },
     "ET00439706|20261218": {
@@ -291,7 +291,7 @@
       "movie": "Avengers: Doomsday"
     },
     "ET00491771|20261218": {
-      "status": "AVAILABLE",
+      "status": "BOOKABLE",
       "movie": "Dune: Part Three"
     },
     "ET00439706|20261220": {
