@@ -265,7 +265,7 @@
       "movie": "Avengers: Doomsday"
     },
     "ET00491771|20261216": {
-      "status": "AVAILABLE",
+      "status": "BOOKABLE",
       "movie": "Dune: Part Three"
     },
     "ET00491771|20261221": {
@@ -289,7 +289,7 @@
       "movie": "Dune: Part Three"
     },
     "ET00491771|20261219": {
-      "status": "BOOKABLE",
+      "status": "AVAILABLE",
       "movie": "Dune: Part Three"
     },
     "ET00439706|20261218": {
@@ -309,5 +309,5 @@
       "movie": "Avengers: Doomsday"
     }
   },
-  "fail_streak": 1
+  "fail_streak": 0
 }
