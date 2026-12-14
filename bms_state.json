@@ -216,7 +216,7 @@
       "date": "20261217",
       "cat": "GOLD + 3D GlassL",
       "price": "400.00",
-      "status": "0",
+      "status": "1",
       "movie": "Avengers: Doomsday",
       "screen": "PCX Screen \u00b7 English \u2022 MS-Infinity Vsn 3d"
     },
@@ -756,7 +756,7 @@
       "date": "20261217",
       "cat": "EXECUTIVE",
       "price": "295.00",
-      "status": "1",
+      "status": "0",
       "movie": "Avengers: Doomsday",
       "screen": "PCX HDR by BARCO \u00b7 English \u2022 HDR By Barco"
     },
@@ -835,11 +835,11 @@
       "movie": "Avengers: Doomsday"
     },
     "ET00491771|20261217": {
-      "status": "BOOKABLE",
+      "status": "AVAILABLE",
       "movie": "Dune: Part Three"
     },
     "ET00491771|20261219": {
-      "status": "AVAILABLE",
+      "status": "BOOKABLE",
       "movie": "Dune: Part Three"
     },
     "ET00439706|20261218": {
