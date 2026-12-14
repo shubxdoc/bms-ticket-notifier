@@ -349,6 +349,456 @@
       "status": "2",
       "movie": "Dune: Part Three",
       "screen": "PCX Screen \u00b7 English \u2022 2D"
+    },
+    "ALUC|7967|20261217|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "09:30 AM",
+      "date": "20261217",
+      "cat": "PLATINUM",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7967|20261217|DIRECTOR CHOICE": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "09:30 AM",
+      "date": "20261217",
+      "cat": "DIRECTOR CHOICE",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7967|20261217|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "09:30 AM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "395.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7967|20261217|GOLD.": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "09:30 AM",
+      "date": "20261217",
+      "cat": "GOLD.",
+      "price": "395.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7968|20261217|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261217",
+      "cat": "PLATINUM",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7968|20261217|DIRECTOR CHOICE": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261217",
+      "cat": "DIRECTOR CHOICE",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7968|20261217|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "395.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7968|20261217|GOLD.": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "12:55 PM",
+      "date": "20261217",
+      "cat": "GOLD.",
+      "price": "395.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7969|20261217|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:20 PM",
+      "date": "20261217",
+      "cat": "PLATINUM",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7969|20261217|DIRECTOR CHOICE": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:20 PM",
+      "date": "20261217",
+      "cat": "DIRECTOR CHOICE",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7969|20261217|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:20 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "395.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7969|20261217|GOLD.": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:20 PM",
+      "date": "20261217",
+      "cat": "GOLD.",
+      "price": "395.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7970|20261217|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "07:45 PM",
+      "date": "20261217",
+      "cat": "PLATINUM",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7970|20261217|DIRECTOR CHOICE": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "07:45 PM",
+      "date": "20261217",
+      "cat": "DIRECTOR CHOICE",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7970|20261217|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "07:45 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "395.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7970|20261217|GOLD.": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "07:45 PM",
+      "date": "20261217",
+      "cat": "GOLD.",
+      "price": "395.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7971|20261218|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "09:30 AM",
+      "date": "20261218",
+      "cat": "PLATINUM",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7971|20261218|DIRECTOR CHOICE": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "09:30 AM",
+      "date": "20261218",
+      "cat": "DIRECTOR CHOICE",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7971|20261218|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "09:30 AM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "395.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7971|20261218|GOLD.": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "09:30 AM",
+      "date": "20261218",
+      "cat": "GOLD.",
+      "price": "395.00",
+      "status": "1",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7972|20261218|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:20 PM",
+      "date": "20261218",
+      "cat": "PLATINUM",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7972|20261218|DIRECTOR CHOICE": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:20 PM",
+      "date": "20261218",
+      "cat": "DIRECTOR CHOICE",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7972|20261218|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:20 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "395.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7972|20261218|GOLD.": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:20 PM",
+      "date": "20261218",
+      "cat": "GOLD.",
+      "price": "395.00",
+      "status": "1",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7994|20261218|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "07:45 PM",
+      "date": "20261218",
+      "cat": "PLATINUM",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7994|20261218|DIRECTOR CHOICE": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "07:45 PM",
+      "date": "20261218",
+      "cat": "DIRECTOR CHOICE",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7994|20261218|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "07:45 PM",
+      "date": "20261218",
+      "cat": "GOLD",
+      "price": "395.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|7994|20261218|GOLD.": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "07:45 PM",
+      "date": "20261218",
+      "cat": "GOLD.",
+      "price": "395.00",
+      "status": "1",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|8024|20261219|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "09:30 AM",
+      "date": "20261219",
+      "cat": "PLATINUM",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|8024|20261219|DIRECTOR CHOICE": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "09:30 AM",
+      "date": "20261219",
+      "cat": "DIRECTOR CHOICE",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|8024|20261219|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "09:30 AM",
+      "date": "20261219",
+      "cat": "GOLD",
+      "price": "395.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|8024|20261219|GOLD.": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "09:30 AM",
+      "date": "20261219",
+      "cat": "GOLD.",
+      "price": "395.00",
+      "status": "1",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|8026|20261219|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:20 PM",
+      "date": "20261219",
+      "cat": "PLATINUM",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|8026|20261219|DIRECTOR CHOICE": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:20 PM",
+      "date": "20261219",
+      "cat": "DIRECTOR CHOICE",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|8026|20261219|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:20 PM",
+      "date": "20261219",
+      "cat": "GOLD",
+      "price": "395.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|8026|20261219|GOLD.": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "04:20 PM",
+      "date": "20261219",
+      "cat": "GOLD.",
+      "price": "395.00",
+      "status": "1",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|8027|20261219|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "07:45 PM",
+      "date": "20261219",
+      "cat": "PLATINUM",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|8027|20261219|DIRECTOR CHOICE": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "07:45 PM",
+      "date": "20261219",
+      "cat": "DIRECTOR CHOICE",
+      "price": "450.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|8027|20261219|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "07:45 PM",
+      "date": "20261219",
+      "cat": "GOLD",
+      "price": "395.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "ALUC|8027|20261219|GOLD.": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "07:45 PM",
+      "date": "20261219",
+      "cat": "GOLD.",
+      "price": "395.00",
+      "status": "1",
+      "movie": "Avengers: Doomsday",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
+    },
+    "PRHN|259353|20261217|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "11:50 AM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "1",
+      "movie": "Avengers: Doomsday",
+      "screen": "PCX HDR by BARCO \u00b7 English \u2022 HDR By Barco"
+    },
+    "ALUC|7710|20261217|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:15 PM",
+      "date": "20261217",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0",
+      "movie": "Dune: Part Three",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 2D"
+    },
+    "ALUC|7710|20261217|DIRECTOR CHOICE": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:15 PM",
+      "date": "20261217",
+      "cat": "DIRECTOR CHOICE",
+      "price": "350.00",
+      "status": "0",
+      "movie": "Dune: Part Three",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 2D"
+    },
+    "ALUC|7710|20261217|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:15 PM",
+      "date": "20261217",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "0",
+      "movie": "Dune: Part Three",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 2D"
+    },
+    "ALUC|7710|20261217|GOLD.": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:15 PM",
+      "date": "20261217",
+      "cat": "GOLD.",
+      "price": "295.00",
+      "status": "2",
+      "movie": "Dune: Part Three",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 2D"
     }
   },
   "dates": {
@@ -409,6 +859,10 @@
       "movie": "Avengers: Doomsday"
     },
     "ET00491771|20261224": {
+      "status": "NOT_OPEN",
+      "movie": "Dune: Part Three"
+    },
+    "ET00491771|20261223": {
       "status": "NOT_OPEN",
       "movie": "Dune: Part Three"
     }
