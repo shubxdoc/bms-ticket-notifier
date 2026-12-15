@@ -118,7 +118,7 @@
       "price": "400.00",
       "status": "0",
       "movie": "Avengers: Doomsday",
-      "screen": "PCX Screen \u00b7 English \u2022 MS-Infinity Vsn 3d"
+      "screen": "PCX Screen \u00b7 English \u2022 MS INFVSN 3D"
     },
     "PRHN|259275|20261217|GOLD + 3D GlassL": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -128,7 +128,7 @@
       "price": "400.00",
       "status": "0",
       "movie": "Avengers: Doomsday",
-      "screen": "PCX Screen \u00b7 English \u2022 MS-Infinity Vsn 3d"
+      "screen": "PCX Screen \u00b7 English \u2022 MS INFVSN 3D"
     },
     "PRHN|259276|20261217|GOLD + 3D GlassL": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -138,7 +138,7 @@
       "price": "400.00",
       "status": "0",
       "movie": "Avengers: Doomsday",
-      "screen": "PCX Screen \u00b7 English \u2022 MS-Infinity Vsn 3d"
+      "screen": "PCX Screen \u00b7 English \u2022 MS INFVSN 3D"
     },
     "PRHN|259268|20261217|EXECUTIVE": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -218,7 +218,7 @@
       "price": "400.00",
       "status": "0",
       "movie": "Avengers: Doomsday",
-      "screen": "PCX Screen \u00b7 English \u2022 MS-Infinity Vsn 3d"
+      "screen": "PCX Screen \u00b7 English \u2022 MS INFVSN 3D"
     },
     "PRHN|259228|20261216|EXECUTIVE": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -248,7 +248,7 @@
       "price": "400.00",
       "status": "0",
       "movie": "Avengers: Doomsday",
-      "screen": "PCX Screen \u00b7 English \u2022 MS-Infinity Vsn 3d"
+      "screen": "PCX Screen \u00b7 English \u2022 MS INFVSN 3D"
     },
     "PRHN|259310|20261218|EXECUTIVE": {
       "venue": "Prasads Multiplex: Hyderabad",
@@ -756,7 +756,7 @@
       "date": "20261217",
       "cat": "EXECUTIVE",
       "price": "295.00",
-      "status": "0",
+      "status": "1",
       "movie": "Avengers: Doomsday",
       "screen": "PCX HDR by BARCO \u00b7 English \u2022 HDR By Barco"
     },
@@ -799,6 +799,66 @@
       "status": "2",
       "movie": "Dune: Part Three",
       "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 2D"
+    },
+    "PRHN|259950|20261217|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:45 AM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "0",
+      "movie": "Avengers: Doomsday",
+      "screen": "PCX HDR by BARCO \u00b7 English \u2022 HDR By Barco"
+    },
+    "PRHN|259354|20261217|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "02:55 PM",
+      "date": "20261217",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "1",
+      "movie": "Avengers: Doomsday",
+      "screen": "PCX HDR by BARCO \u00b7 English \u2022 HDR By Barco"
+    },
+    "ALUC|7997|20261216|PLATINUM": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:25 PM",
+      "date": "20261216",
+      "cat": "PLATINUM",
+      "price": "350.00",
+      "status": "0",
+      "movie": "Dune: Part Three",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 2D"
+    },
+    "ALUC|7997|20261216|DIRECTOR CHOICE": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:25 PM",
+      "date": "20261216",
+      "cat": "DIRECTOR CHOICE",
+      "price": "350.00",
+      "status": "0",
+      "movie": "Dune: Part Three",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 2D"
+    },
+    "ALUC|7997|20261216|GOLD": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:25 PM",
+      "date": "20261216",
+      "cat": "GOLD",
+      "price": "295.00",
+      "status": "0",
+      "movie": "Dune: Part Three",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 2D"
+    },
+    "ALUC|7997|20261216|GOLD.": {
+      "venue": "ALLU Cinemas: Kokapet",
+      "time": "11:25 PM",
+      "date": "20261216",
+      "cat": "GOLD.",
+      "price": "295.00",
+      "status": "0",
+      "movie": "Dune: Part Three",
+      "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 2D"
     }
   },
   "dates": {
@@ -815,7 +875,7 @@
       "movie": "Avengers: Doomsday"
     },
     "ET00491771|20261216": {
-      "status": "AVAILABLE",
+      "status": "BOOKABLE",
       "movie": "Dune: Part Three"
     },
     "ET00491771|20261221": {
@@ -839,7 +899,7 @@
       "movie": "Dune: Part Three"
     },
     "ET00491771|20261219": {
-      "status": "BOOKABLE",
+      "status": "AVAILABLE",
       "movie": "Dune: Part Three"
     },
     "ET00439706|20261218": {
