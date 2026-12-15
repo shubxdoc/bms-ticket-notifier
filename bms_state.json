@@ -346,7 +346,7 @@
       "date": "20261219",
       "cat": "GOLD",
       "price": "295.00",
-      "status": "2",
+      "status": "1",
       "movie": "Dune: Part Three",
       "screen": "PCX Screen \u00b7 English \u2022 2D"
     },
@@ -831,7 +831,7 @@
       "movie": "Avengers: Doomsday"
     },
     "ET00439706|20261219": {
-      "status": "AVAILABLE",
+      "status": "BOOKABLE",
       "movie": "Avengers: Doomsday"
     },
     "ET00491771|20261217": {
@@ -839,11 +839,11 @@
       "movie": "Dune: Part Three"
     },
     "ET00491771|20261219": {
-      "status": "AVAILABLE",
+      "status": "BOOKABLE",
       "movie": "Dune: Part Three"
     },
     "ET00439706|20261218": {
-      "status": "BOOKABLE",
+      "status": "AVAILABLE",
       "movie": "Avengers: Doomsday"
     },
     "ET00439706|20261224": {
@@ -851,7 +851,7 @@
       "movie": "Avengers: Doomsday"
     },
     "ET00491771|20261218": {
-      "status": "BOOKABLE",
+      "status": "AVAILABLE",
       "movie": "Dune: Part Three"
     },
     "ET00439706|20261220": {
