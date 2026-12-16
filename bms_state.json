@@ -746,7 +746,7 @@
       "date": "20261219",
       "cat": "GOLD.",
       "price": "395.00",
-      "status": "1",
+      "status": "0",
       "movie": "Avengers: Doomsday",
       "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
     },
@@ -901,7 +901,7 @@
       "movie": "Avengers: Doomsday"
     },
     "ET00439706|20261219": {
-      "status": "AVAILABLE",
+      "status": "BOOKABLE",
       "movie": "Avengers: Doomsday"
     },
     "ET00491771|20261217": {
@@ -913,7 +913,7 @@
       "movie": "Dune: Part Three"
     },
     "ET00439706|20261218": {
-      "status": "BOOKABLE",
+      "status": "AVAILABLE",
       "movie": "Avengers: Doomsday"
     },
     "ET00439706|20261224": {
