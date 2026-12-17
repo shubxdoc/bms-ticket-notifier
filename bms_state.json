@@ -426,7 +426,7 @@
       "date": "20261217",
       "cat": "GOLD.",
       "price": "395.00",
-      "status": "0",
+      "status": "1",
       "movie": "Avengers: Doomsday",
       "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
     },
@@ -746,7 +746,7 @@
       "date": "20261219",
       "cat": "GOLD.",
       "price": "395.00",
-      "status": "1",
+      "status": "0",
       "movie": "Avengers: Doomsday",
       "screen": "DOLBY CINEMA \u00b7 English \u2022 DOLBY CINEMA 3D"
     },
@@ -816,7 +816,7 @@
       "date": "20261217",
       "cat": "EXECUTIVE",
       "price": "295.00",
-      "status": "0",
+      "status": "1",
       "movie": "Avengers: Doomsday",
       "screen": "PCX HDR by BARCO \u00b7 English \u2022 HDR By Barco"
     },
