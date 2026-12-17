@@ -46,7 +46,7 @@
       "date": "20261218",
       "cat": "GOLD + 3D GlassL",
       "price": "400.00",
-      "status": "0",
+      "status": "1",
       "movie": "Avengers: Doomsday",
       "screen": "PCX Screen \u00b7 English \u2022 MS INFVSN 3D"
     },
@@ -938,6 +938,10 @@
     },
     "ET00439706|20261216": {
       "status": "AVAILABLE",
+      "movie": "Avengers: Doomsday"
+    },
+    "ET00439706|20261225": {
+      "status": "NOT_OPEN",
       "movie": "Avengers: Doomsday"
     }
   },
